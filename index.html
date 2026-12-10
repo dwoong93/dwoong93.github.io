@@ -477,6 +477,7 @@ footer { font-size: 0.85rem; color: var(--muted); border-top: 1px solid var(--li
   </div>
   <div class="decision"><h3>Key decision</h3><p><b>Test it on the ground, not just in the sandbox.</b> Booking a real taxi in Seoul as a foreign rider let me check the whole experience before real travellers did.</p></div>
   <div class="outcome"><h3>Outcome</h3><p>Kakao supply now serves <b>over 1 million requests a month</b>, fed by many demand partners. K.ride alone does about 120,000 requests and 82,000 completed bookings a month.</p></div>
+  <div class="decision"><h3>What I'd do differently</h3><p>Kakao had no "arrived" update, so at launch I approved a timer-based workaround. It tested fine, but as volume grew in late 2024, riders were sometimes told their car had arrived when it hadn't, which led to cancellations, fee disputes and support cases. I specified a fix using data we already had, marking "arrived" only when the driver is within about 10 metres of the pickup, but I handed over before it was built. Since then, I treat status updates as explicit requirements in every API review and test edge cases like a late driver before launch.</p></div>
 </section>
 
 <!-- Case: heycars -->
