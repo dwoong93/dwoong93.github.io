@@ -85,3 +85,9 @@ Plain record of every change to this site, so it's easy to trace if something br
 - Why: Daryl confirmed (22:12 SGT) the 50-exercise gold set is still being written; the page said it was done.
 - Change: Exercise Log "Evals" bullet now reads "wrote the evaluation spec; now writing a 50-exercise gold set, with scoring to follow."
 - Build: python3 tools/build.py tools/artifact-export.html. Claude artifact updated to v77.
+
+## 2026-12-10: Kakao "arrived" lesson added
+- Branch: add/kakao-arrived-lesson (merge into `main` only after Daryl approves)
+- Why: Daryl asked (11:51 SGT) to add his "what I'd do differently" story to the Kakao case study so portfolio readers see it, not only interviewers. "Add that story and don't touch anything else."
+- Change: one new "What I'd do differently" box (existing `decision` style) at the end of the Kakao case study, after Outcome. Nothing else changed.
+- Build: edited index.html directly (one line added) instead of re-running tools/build.py from a fresh artifact export, so no other part of the page could change. Claude artifact updated with the same box.
